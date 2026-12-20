@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a B.Tech CSE (Data Science) student at **Raj Kumar Goel Institute of Technology** (2023–2027), based in Delhi, India. I like building full-stack apps end to end — from SQL-backed dashboards to real-time WebRTC platforms — and I spend my spare cycles on competitive programming and cloud/ML certifications. Currently building **[D&C MediaHouse](https://www.dcmediahouse.in/)**, a cinematic portfolio site on Next.js 15 with a headless Sanity CMS and adaptive HLS video streaming via Mux.
+I'm a B.Tech CSE (Data Science) student at **Raj Kumar Goel Institute of Technology** (2023–2027), based in Ghaziabad, Uttar Pradesh, India. I like building full-stack apps end to end — from SQL-backed dashboards to real-time WebRTC platforms — and I spend my spare cycles on competitive programming and cloud/ML certifications. Currently building **[D&C MediaHouse](https://www.dcmediahouse.in/)**, a cinematic portfolio site on Next.js 15 with a headless Sanity CMS and adaptive HLS video streaming via Mux.
 
 - 🎓 Selected on-site participant, **AWS Hackathon @ Techkriti '26, IIT Kanpur**
 - 🧩 100+ algorithmic problems solved on LeetCode (C++ & Python)
